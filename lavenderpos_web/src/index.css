@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Michroma&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html {
+  margin: 0.5rem 1.5rem 0.5rem 1.5rem;
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: "JetBrains Mono", monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.icon {
+  filter: drop-shadow(0 0 1rem #9721f8);
+  transition: all 0.3s ease-in-out;
+}
+.icon:hover {
+  transition: all 0.3s ease-in-out;
+  filter: drop-shadow(0 0 3rem #9721f8);
+}
+.linux:hover {
+  transition: all 0.3s ease-in-out;
+  filter: drop-shadow(0 0 1rem #ffcb87);
+}
+.windows:hover {
+  transition: all 0.3s ease-in-out;
+  filter: drop-shadow(0 0 1rem #87f1ff);
+}
+.mac:hover {
+  transition: all 0.3s ease-in-out;
+  filter: drop-shadow(0 0 1rem #87f1ff);
+}
+
+.FooterBar{
+  background-color: #af52fc;
+  border-radius: 0.5rem;
+  height: 3rem;
+  color: white;
+}
